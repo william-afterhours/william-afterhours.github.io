@@ -10,6 +10,12 @@ Full charter: [docs/CHARTER.md](docs/CHARTER.md). Grading scale and rules: [docs
 
 ## Cases so far
 
+### [A dead friend comes to say goodbye: Shensu and Zhikuan (China, 643) — similar case](cases/CA-CN-643-shensu.md)
+
+![Zhikuan's letter as quoted in chapter 15 of the Further Biographies of Eminent Monks: "yesterday, on the night of the 25th, his spirit came down"](assets/CA-CN-643-shensu--xgsz-ch15-letter.jpg)
+
+The first record examined for crisis apparitions (a person appearing to someone far away at the moment of death). In 643 the monk Zhikuan had a night in which his friend Shensu came, lay down beside him and talked until dawn; only afterwards did the news come that Shensu had died. The same seventh-century book tells it twice. The compiler's retelling puts the visit on the night of the death; Zhikuan's own letter, quoted in the other telling, puts it on "the night of the 25th", the night after the later of the book's two death dates. Because a crisis apparition must fall within twelve hours of the death, it is kept as a **similar case and not counted**. It is also a clear example of a story's timing being tightened in the retelling.
+
 ### [Daisy Dryden: "Allie has come for me" (San Jose, 1864)](cases/DBV-US-1864-dryden.md)
 
 ![Page 53 of the 1909 edition of "Daisy Dryden: A Memoir", with the words "Allie has come for me" and "Come, Allie"](assets/DBV-US-1864-dryden--memoir-1909-p53.jpg)

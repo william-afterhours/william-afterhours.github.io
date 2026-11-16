@@ -1,6 +1,6 @@
 ---
 title: Timeline
-updated: 2026-11-07
+updated: 2026-11-16
 ---
 
 # Timeline (generated)
@@ -13,6 +13,7 @@ Columns: event year → year of the first record · card · phenomenon code and 
 
 | Years | Card | Type | Cluster | Investigator | Grades | Status |
 |---|---|---|---|---|---|---|
+| 643 → 643 (letter, quoted) / 645–665 (compilation) | [[CA-CN-643-shensu\|A dead friend comes to say goodbye: Shensu and Zhikuan (China, 643) — similar case]] | — ·  | ANC-EA · CN | none | — · — · I2 · no | reviewed |
 | before 1793 → 1793 | [[DBV-CN-1793-zhang\|Lady Zhang sees who has come for her (China, before 1793)]] | DBV ·  | EA · CN | [[P-Ji-Yun]] | C · V— · I1 · no | reviewed |
 | 1864 → 1894 | [[DBV-US-1864-dryden\|Daisy Dryden: \"Allie has come for me\" (San Jose, 1864)]] | DBV · V | EU-W · US | [[O-ASPR]] | C · V0 · I2 · no | reviewed |
 | 1883 → 1883 | [[DBV-GB-1883-browning\|Louisa Browning calls her sister's name (London, 1883)]] | DBV ·  | EU-W · GB | [[O-ASPR]] | C · V— · I2 · no | reviewed |
@@ -47,7 +48,7 @@ Columns: event year → year of the first record · card · phenomenon code and 
 
 ## Link check
 
-- 322 wikilinks in 50 files checked on 2026-11-07.
+- 332 wikilinks in 52 files checked on 2026-11-16.
 - 4 link(s) point to pages that do not exist yet (planned cards count as leads, not records):
   - `cases/NDE-NL-1979-dentures.md` → `NDE-INTL-2014-aware`
   - `entities/M-obe-veridical-resuscitation.md` → `NDE-INTL-2014-aware`

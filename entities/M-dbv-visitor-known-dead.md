@@ -9,7 +9,7 @@ dates: ""
 aliases: ["take-away vision", "the dead come to fetch the dying", "visions of the dying of persons known to be dead", "core DBV S-layer motif"]
 links: [DBV-GB-1883-browning, DBV-US-1864-dryden, DBV-GB-1924-doris, DBV-CN-1793-zhang, M-dbv-visitor-unknown-dead, P-Barrett-WF, P-Hyslop-JH, P-Ji-Yun, T-Dizang-sutra]
 status: draft
-updated: 2026-11-07
+updated: 2026-11-16
 ---
 
 # Motif: the dead relative who comes for the dying
@@ -70,4 +70,5 @@ A dying person, shortly before death, sees, greets or calls by name a dead relat
 - **Ancient and medieval Europe.** Gregory the Great's *Dialogues* IV was listed as an ANC-EU candidate. METHOD §5 counts ANC- records separately only when no textual route to another cluster is confirmed; the *Dialogues* stand at the head of the Latin Christian deathbed literature that EU-W records draw on, so they are probably the same lineage as EU-W, not a separate cluster. To be checked before carding.
 - **First English access to non-Western deathbed texts** (for route ② of pre-1900 EU-W records): *Buddhist Mahâyâna Texts* (SBE XLIX) 1894; *Garuda Purana* 1908–1911; *Tibetan Book of the Dead* 1927 (archive.org catalogue, 2026-10-31).
 - **East Asia before Christian books (2026-11-07, session 10).** Searched: CBETA XML of the Tang–Qing biographies of monks and rebirth collections (Taishō 2059, 2060, 2061, 2070–2072, 2082–2084, 2122, 2035, 1969A, 1970; X 1539–1556) and the Kanripo Siku texts of 19 Tang–Song tale collections (KR3l0110–0128) including the whole 《太平廣記》 and the 50-juan 《夷堅志》, scanned for a deathbed term within 70–80 characters of a dead-kin, dead-friend or fetching term. Results above (627, 936–947, 919/1066/1187). **No record with a named witness was found**, so no C card. Visitor types before 1584: Amitābha and his host (most), heavenly beings, officers of the underworld, the wronged dead seeking retribution, and, rarely, a dead friend or kin in a Pure Land frame. The dead relative who comes to welcome the dying, as in Lady Zhang (1793), was not found before the Qing in these texts.
+- **Japan before 1549 and Korea before 1614 (2026-11-16, session 11).** Medieval Japanese setsuwa and histories (今昔物語集 complete, 宇治拾遺, 古事談, 古今著聞集, 十訓抄, 撰集抄, 発心集, 宝物集, 沙石集, 日本霊異記, 元亨釈書, the four 鏡) and 22 Korean miscellanies in 大東野乘 were scanned the same way: **no deathbed record of a dead relative or friend coming for the dying.** Details in `sources/ea-route3-2026-11.md` §7. Cluster note: records before the early modern period (such as 道傑 627) belong to ANC-EA under METHOD §5, not EA; the 627 row is labelled EA above for the region and is D in any case.
 - **EU-W filled (2026-11-07).** Cards [[DBV-GB-1883-browning]] and [[DBV-US-1864-dryden]] are two C/I2 records with S7 = 2 by different recorders: under METHOD §8 they fill the EU-W cluster of the DBV S layer, the first filled cluster in the study. Both reached print through Hyslop (ASPR), one investigating body.
