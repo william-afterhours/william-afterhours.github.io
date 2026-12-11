@@ -14,11 +14,11 @@ grade_R: "—"
 grade_V: "—"
 cap: "2"
 unfavorable: []
-links: [M-dbv-visitor-known-dead]
+links: [M-dbv-visitor-known-dead, M-ca-appearance-at-death, CA-FR-1880-wingfield]
 counter: none
 countable: no
 status: reviewed
-updated: 2026-11-16
+updated: 2026-12-11
 ---
 
 # A dead friend comes to say goodbye — the monk Zhikuan dreams that his friend Shensu has come to take leave of him, and learns the next day that Shensu has died (China, 643). A similar case: it does not meet the timing rule for a crisis apparition
@@ -152,6 +152,8 @@ Search log: 2026-11-16, CBETA XML of *Gaoseng zhuan* (T2059), *Xu gaoseng zhuan*
 
 | Target | Relation | Verdict | Grade | Reason |
 |---|---|---|---|---|
+| [[M-ca-appearance-at-death]] | R-MOT | recurrence | confirmed | Entered in the CA motif ledger as a similar case (ANC-EA) |
+| [[CA-FR-1880-wingfield]] | R-MOT | recurrence (no contact) | confirmed | The first counted CA card (1880): a dream visit some hours after the death, dated in the percipient's own note before the news. Here the percipient's own words date the visit too late |
 | [[M-dbv-visitor-known-dead]] | R-INV (same compiler, same chapter) | neutral | confirmed | Shensu's friend Daojie (d. 627, same monastery, same book ch. 13) is the earliest East Asian "dead friend at the deathbed" record in the DBV motif ledger. Both come from Daoxuan's ch. 13 |
 
 ## 11. Cultural independence

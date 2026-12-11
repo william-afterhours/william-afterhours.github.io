@@ -10,6 +10,12 @@ Full charter: [docs/CHARTER.md](docs/CHARTER.md). Grading scale and rules: [docs
 
 ## Cases so far
 
+### ["Appearance — Thursday night": Frederick Wingfield's note (Brittany, 1880)](cases/CA-FR-1880-wingfield.md)
+
+![Page 200 of Phantasms of the Living (1886): Gurney's transcription of the note-book entry "Appearance — Thursday night, 25th of March, 1880. R. B. W. B. God forbid!"](assets/CA-FR-1880-wingfield--potl-1886-p200-notebook.jpg)
+
+The first crisis apparition counted in this study. An Englishman living in Brittany dreamed on the night of 25 March 1880 that his brother was sitting in his room, woke half out of bed, and the next morning wrote in his note-book "Appearance — Thursday night, 25th of March, 1880. R. B. W. B. God forbid!" Three days later he heard that his brother had died in England that evening after a hunting fall. The death is confirmed by the *London Gazette* and the civil death index; the note-book was inspected by the investigator Edmund Gurney in 1884. Record grade **B**, verified information **V1**, independence **I2**. It falls short of V2 because the only record made before the news was the man's own note, kept in his own book, and the note names two possible men (his brother or a friend). A critic made exactly these points in 1887.
+
 ### [A dead friend comes to say goodbye: Shensu and Zhikuan (China, 643) — similar case](cases/CA-CN-643-shensu.md)
 
 ![Zhikuan's letter as quoted in chapter 15 of the Further Biographies of Eminent Monks: "yesterday, on the night of the 25th, his spirit came down"](assets/CA-CN-643-shensu--xgsz-ch15-letter.jpg)
