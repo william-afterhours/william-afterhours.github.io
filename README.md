@@ -10,6 +10,12 @@ Full charter: [docs/CHARTER.md](docs/CHARTER.md). Grading scale and rules: [docs
 
 ## Cases so far
 
+### ["X. Dream": Dr. Mann's diary (Cambridge, 1904)](cases/CA-GB-1904-mann.md)
+
+![Page 100 of the Journal of the Society for Psychical Research, June 1905: Mrs. Mann's account of her dream, signed S. Mann and A. H. Mann](assets/CA-GB-1904-mann--jspr-1905-p100-account.jpg)
+
+A Cambridge woman dreamed on the night of 22 January 1904 of her old doctor, whom she had not seen for ten years. Her husband wrote the doctor's surname and "Dream" in his diary that morning. A week later a notice came that the doctor had died at about 4.30 that same morning. The investigators came in person within a month and later saw the diary. It is the first record in this study written down before the news by someone other than the experiencer. Record grade **A**, verified information **V1**, independence **I1**. It falls short of V2 because the note holds only a name and a date, and nobody asked whether word of the doctor's last illness had reached the house.
+
 ### ["Appearance — Thursday night": Frederick Wingfield's note (Brittany, 1880)](cases/CA-FR-1880-wingfield.md)
 
 ![Page 200 of Phantasms of the Living (1886): Gurney's transcription of the note-book entry "Appearance — Thursday night, 25th of March, 1880. R. B. W. B. God forbid!"](assets/CA-FR-1880-wingfield--potl-1886-p200-notebook.jpg)

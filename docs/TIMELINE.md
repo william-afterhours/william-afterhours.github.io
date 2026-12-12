@@ -1,6 +1,6 @@
 ---
 title: Timeline
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # Timeline (generated)
@@ -18,6 +18,7 @@ Columns: event year → year of the first record · card · phenomenon code and 
 | 1864 → 1894 | [[DBV-US-1864-dryden\|Daisy Dryden: \"Allie has come for me\" (San Jose, 1864)]] | DBV · V | EU-W · US | [[O-ASPR]] | C · V0 · I2 · no | reviewed |
 | 1880 → 1880 | [[CA-FR-1880-wingfield\|\"Appearance — Thursday night\": Frederick Wingfield's note (Brittany, 1880)]] | CA ·  | EU-W · FR | [[O-SPR]] | B · V1 · I2 · SV | reviewed |
 | 1883 → 1883 | [[DBV-GB-1883-browning\|Louisa Browning calls her sister's name (London, 1883)]] | DBV ·  | EU-W · GB | [[O-ASPR]] | C · V— · I2 · no | reviewed |
+| 1904 → 1904 | [[CA-GB-1904-mann\|\"X. Dream\": Dr. Mann's diary (Cambridge, 1904)]] | CA ·  | EU-W · GB | [[O-SPR]] | A · V1 · I1 · V | reviewed |
 | 1924 → 1926 | [[DBV-GB-1924-doris\|Doris sees Vida (London, 1924)]] | DBV · V | EU-W · GB | [[P-Barrett-WF]] | B · V1 · I0 · V | reviewed |
 | 1979 → 1991 | [[NDE-NL-1979-dentures\|The man with the dentures (Nijmegen, 1979)]] | NDE · V | EU-W · NL | [[O-Merkawah]] | C · V1 · I0 · V | reviewed |
 | 1991 → 1994 | [[NDE-US-1991-reynolds\|Pam Reynolds and the bone saw (Phoenix, 1991)]] | NDE · V | EU-W · US | [[P-Sabom-MB]] | C · V1 · I0 · SV | reviewed |
@@ -26,7 +27,7 @@ Columns: event year → year of the first record · card · phenomenon code and 
 
 | Dates | Entity | Type · role | Linked to |
 |---|---|---|---|
-| 643- | [[M-ca-appearance-at-death\|A dying or just-dead person appears to someone far away who does not yet know (crisis apparition)]] | motif ·  | [[CA-FR-1880-wingfield]], [[CA-CN-643-shensu]], [[O-SPR]] |
+| 643- | [[M-ca-appearance-at-death\|A dying or just-dead person appears to someone far away who does not yet know (crisis apparition)]] | motif ·  | [[CA-FR-1880-wingfield]], [[CA-GB-1904-mann]], [[CA-CN-643-shensu]], [[O-SPR]] |
 | c.700 | [[T-Dizang-sutra\|Sutra of the Fundamental Vows of the Bodhisattva Ksitigarbha (地藏菩薩本願經), Taishō no. 412]] | text ·  | [[DBV-CN-1793-zhang]], [[M-dbv-visitor-known-dead]] |
 | 1724-1805 | [[P-Ji-Yun\|Ji Yun (紀昀, also Ji Xiaolan 紀曉嵐)]] | person · author | [[DBV-CN-1793-zhang]], [[M-dbv-visitor-known-dead]] |
 | c.1805-1883 | [[P-Browning-Louisa\|Louisa Browning]] | person · subject | [[DBV-GB-1883-browning]], [[P-Chute-Ellen]], [[M-dbv-visitor-known-dead]] |
@@ -35,7 +36,7 @@ Columns: event year → year of the first record · card · phenomenon code and 
 | 1854-1920 | [[P-Hyslop-JH\|James Hervey Hyslop]] | person · investigator | [[DBV-GB-1883-browning]], [[O-ASPR]], [[P-Barrett-WF]], [[M-dbv-visitor-known-dead]], [[M-dbv-visitor-unknown-dead]] |
 | 1867-1945 | [[P-Barrett-Florence\|Florence Elizabeth Barrett (née Willey)]] | person · witness | [[DBV-GB-1924-doris]], [[P-Barrett-WF]], [[L-Mothers-Hospital-Clapton]] |
 | fl. 1868-1883 | [[P-Chute-Ellen\|Ellen Chute, Lady Chute (née Browning)]] | person · author | [[DBV-GB-1883-browning]], [[P-Browning-Louisa]] |
-| 1882- | [[O-SPR\|Society for Psychical Research (SPR), London]] | org · SPR | [[CA-FR-1880-wingfield]], [[P-Gurney-E]], [[P-Barrett-WF]], [[O-ASPR]], [[DBV-GB-1924-doris]] |
+| 1882- | [[O-SPR\|Society for Psychical Research (SPR), London]] | org · SPR | [[CA-FR-1880-wingfield]], [[CA-GB-1904-mann]], [[P-Gurney-E]], [[P-Barrett-WF]], [[O-ASPR]], [[DBV-GB-1924-doris]] |
 | 1885- | [[O-ASPR\|American Society for Psychical Research (ASPR)]] | org · ASPR | [[DBV-GB-1883-browning]], [[P-Hyslop-JH]], [[P-Barrett-WF]] |
 | 1913-1986 | [[L-Mothers-Hospital-Clapton\|The Mothers' Hospital, Clapton (Salvation Army maternity hospital)]] | place ·  | [[DBV-GB-1924-doris]], [[P-Barrett-Florence]] |
 | 1956-2010 | [[P-Reynolds-Pam\|Pam Reynolds]] | person · subject | [[NDE-US-1991-reynolds]], [[P-Sabom-MB]], [[P-Spetzler-RF]], [[L-Barrow-Neurological-Institute]], [[M-obe-veridical-resuscitation]] |
@@ -52,7 +53,7 @@ Columns: event year → year of the first record · card · phenomenon code and 
 
 ## Link check
 
-- 362 wikilinks in 58 files checked on 2026-12-11.
+- 392 wikilinks in 61 files checked on 2026-12-12.
 - 4 link(s) point to pages that do not exist yet (planned cards count as leads, not records):
   - `cases/NDE-NL-1979-dentures.md` → `NDE-INTL-2014-aware`
   - `entities/M-obe-veridical-resuscitation.md` → `NDE-INTL-2014-aware`

@@ -7,9 +7,9 @@ role: SPR
 cluster: EU-W
 dates: "1882-"
 aliases: ["SPR", "Proceedings of the Society for Psychical Research", "Journal of the Society for Psychical Research", "Literary Committee"]
-links: [CA-FR-1880-wingfield, P-Gurney-E, P-Barrett-WF, O-ASPR, DBV-GB-1924-doris]
+links: [CA-FR-1880-wingfield, CA-GB-1904-mann, P-Gurney-E, P-Barrett-WF, O-ASPR, DBV-GB-1924-doris]
 status: draft
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # Society for Psychical Research — investigating-body code SPR
@@ -26,6 +26,9 @@ The London society founded in 1882 whose Literary Committee (Hon. Secretaries Ed
 | 1883–84 | Correspondence with F. Wingfield; note-book inspected by Gurney | EN / EU-W | collector · S6 = 1 | confirmed (#1 vol. I pp. 199–201) | [[CA-FR-1880-wingfield]] |
 | 1886 | *Phantasms of the Living*, 2 vols | EN / EU-W | publisher | confirmed | archive.org `phantasmsoflivin001gurn`, `phantasmsoflivin02gurn` |
 | 1887 | Innes's critique and Gurney's reply in *The Nineteenth Century* | EN | rebuttal · reply | confirmed in part | See card CA-FR-1880-wingfield §9 |
+| 1894 | "Report on the Census of Hallucinations", *Proc. SPR* 10 | EN / EU-W | survey | confirmed (searched 2026-12-12) | Of 17 coincidences noted at the time, the note seen in 2 (p. 223). `sources/v2-search-2026-12.md` |
+| 1904–05 | Mann case investigated in person (E. M. Sidgwick, F. J. M. Stratton); *Journal* 12, June 1905 | EN / EU-W | investigator · S6 = 2 | confirmed | [[CA-GB-1904-mann]] |
+| 1923 | E. M. Sidgwick's review of the *Journal* telepathy cases since 1886, *Proc. SPR* 33 | EN | reviewer | confirmed | Reprints the Mann case |
 | 1926 | W. F. Barrett (a founder) publishes *Death-Bed Visions* | EN / EU-W | recorder's household published the motif → I0 for its DBV cases | confirmed | [[DBV-GB-1924-doris]] |
 
 ## 3. Connections
@@ -33,6 +36,7 @@ The London society founded in 1882 whose Literary Committee (Hon. Secretaries Ed
 | Target `[[id]]` | Relation | Verdict | Grade | Reason |
 |---|---|---|---|---|
 | [[CA-FR-1880-wingfield]] | R-INV | neutral | confirmed | Collector (after the record) and publisher |
+| [[CA-GB-1904-mann]] | R-INV | neutral | confirmed | Investigated in person and published (1904–05) |
 | [[P-Gurney-E]] | R-INV | neutral | confirmed | Hon. Secretary of the Literary Committee; principal author of *Phantasms* |
 | [[P-Barrett-WF]] | R-INV | neutral | unverified | Founding member (received account; not checked against the Society's own records) |
 | [[O-ASPR]] | R-INV | neutral | confirmed | Separate body (METHOD §5: different institutions are different bodies) |

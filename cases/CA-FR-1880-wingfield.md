@@ -14,11 +14,11 @@ grade_R: B
 grade_V: V1
 cap: ""
 unfavorable: [H5, H7, H8]
-links: [M-ca-appearance-at-death, O-SPR, P-Gurney-E, CA-CN-643-shensu, DBV-GB-1883-browning]
+links: [M-ca-appearance-at-death, O-SPR, P-Gurney-E, CA-CN-643-shensu, DBV-GB-1883-browning, CA-GB-1904-mann]
 counter: D
 countable: SV
 status: reviewed
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # "Appearance — Thursday night" — an Englishman living in Brittany dreams that his brother is sitting in his room, writes a dated note before any news comes, and learns three days later that the brother died in England that evening (France, 1880)
@@ -181,6 +181,7 @@ Search log: 2026-12-11. (a) Contemporary critique: A. Taylor Innes, *Nineteenth 
 |---|---|---|---|---|
 | [[M-ca-appearance-at-death]] | R-MOT | recurrence | confirmed | First counted entry in the CA motif ledger (EU-W) |
 | [[CA-CN-643-shensu]] | R-MOT | recurrence (no contact) | confirmed | The same structure 1,237 years earlier in China, a similar case. In both, a dream visit by a man already dead; in both the percipient's own written words survive. Here the percipient's own record is dated before the news; there it was after |
+| [[CA-GB-1904-mann]] | R-MOT | recurrence (no contact) | confirmed | The same pattern 24 years later: a dream visit within hours of the death, noted next morning before the news, but by the husband, not the dreamer (S5 = 2). It also stops at V1 |
 | [[O-SPR]] | R-INV | neutral | confirmed | Collector and publisher (1884–86) |
 | [[P-Gurney-E]] | R-INV | neutral | confirmed | Inspected the note-book; wrote the case and the 1887 reply |
 | [[DBV-GB-1883-browning]] | R-INV | neutral | inferred | A private document of the early 1880s that predates its investigator; the same pattern of an I2 record later printed by a psychical research society |
@@ -202,7 +203,7 @@ Independence **I2**. As with card 4 (a private letter later printed by the ASPR)
 ## 12. Notes
 
 - **What this card means for the count.** CA, S layer: EU-W is filled by one B card (METHOD §8). CA, V layer: one V1. V2 remains 0 across the study.
-- **Why not V2.** The rule asks for a dated record by a third party before the check. Innes's 1887 test (a document "issued" before the news) is the same idea. Wingfield's note fails it only because it stayed in his own book. A CA case where a letter or telegram left the percipient's hands before the news, and survives or was seen by an investigator, would be the V2 candidate. *Phantasms* has no such case by Innes's count (#4 p. 178). Gurney's reply (#5 pp. 524, 528) names cases 21, 685 and 197 against him, but none is a death with an issued document seen by the editors: 21 is a baby's fall out of bed (Keulemans' postmarked letter), 685 a hypnotic experiment, and 197 (Isabella Bird and "Mountain Jim", Interlaken, September 1874) a note made with a companion in diaries not yet shown, with the timing about 8 hours after the death or 16 hours before it, depending on the day. Case 197 is kept as a lead. Next places to look: the SPR *Journal* and *Proceedings* after 1886 (the 1894 Census of Hallucinations) and the ASPR *Journal* 1907–20.
+- **Why not V2.** The rule asks for a dated record by a third party before the check. Innes's 1887 test (a document "issued" before the news) is the same idea. Wingfield's note fails it only because it stayed in his own book. A CA case where a letter or telegram left the percipient's hands before the news, and survives or was seen by an investigator, would be the V2 candidate. *Phantasms* has no such case by Innes's count (#4 p. 178). Gurney's reply (#5 pp. 524, 528) names cases 21, 685 and 197 against him, but none is a death with an issued document seen by the editors: 21 is a baby's fall out of bed (Keulemans' postmarked letter), 685 a hypnotic experiment, and 197 (Isabella Bird and "Mountain Jim", Interlaken, September 1874) a note made with a companion in diaries not yet shown, with the timing about 8 hours after the death or 16 hours before it, depending on the day. Case 197 is kept as a lead. Next places to look: the SPR *Journal* and *Proceedings* after 1886 (the 1894 Census of Hallucinations) and the ASPR *Journal* 1907–20. (Searched 2026-12-12: one third-party note found, [[CA-GB-1904-mann]], still V1; log in `sources/v2-search-2026-12.md`.)
 - **Not checked.** The date and place of the hunting fall (it decides whether the family could have warned him); the note-book itself (its present whereabouts are unknown); *The Times* of 30 March 1880 and the *Essex Independent* (paywalled); the pages of Innes's article after p. 182 (missing from the scan); whether case 23 was first printed in the SPR *Journal* or *Proceedings* before 1886.
 - **The prince's discrepancies** (bedside, February) are recorded, not used against the case: they are a third party's memory four years later of a story told to him, and Gurney printed them as they were.
 - **Names.** All persons are long dead and public in the 1886 book; full names used.
