@@ -42,6 +42,9 @@ jobs:
           npm ci
           npx quartz build
 
+      - name: 사이트 뿌리 파일(robots.txt, IndexNow 키)
+        run: cp site/root/* quartz-src/public/
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: quartz-src/public

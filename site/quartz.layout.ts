@@ -31,6 +31,7 @@ export const sharedPageComponents: SharedLayout = {
       "Written by William": "https://github.com/william-afterhours",
       Repository: "https://github.com/william-afterhours/william-afterhours.github.io",
       Discussions: "https://github.com/william-afterhours/william-afterhours.github.io/discussions",
+      "Report an error or suggest a case": "https://github.com/william-afterhours/william-afterhours.github.io/issues/new",
       한국어: "/ko/",
     },
   }),
