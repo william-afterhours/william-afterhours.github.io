@@ -10,6 +10,12 @@ Full charter: [docs/CHARTER.md](docs/CHARTER.md). Grading scale and rules: [docs
 
 ## Cases so far
 
+### [A death announced at breakfast: Dr. Liébeault's writing medium (Nancy, 1868)](cases/CA-FR-1868-liebeault.md)
+
+![Page 293 of Phantasms of the Living, vol. 1 (1886): Liébeault's account of the morning of 7 February 1868](assets/CA-FR-1868-liebeault--potl-1886-p293-message.jpg)
+
+One February morning in 1868, at about eight, a young teacher staying at Nancy wrote in a trance that a friend was announcing her own death. Within the hour her family brought the notebook to the physician Ambroise-Auguste Liébeault, and the same day they wrote to her old school at Koblenz on a pretext. The reply brought a printed death notice: the friend had died that morning at about eight. Liébeault wrote it down seventeen years later and again in 1891, and the two accounts give the friend different names. Record grade **C**, verified information **V1**, independence **I2**. The check was designed well; the record of it is one man's memory.
+
 ### ["About three o'clock to-day": Emma Stramm's automatic message (Wilna, 1887)](cases/CA-LT-1887-stramm.md)
 
 ![Page 343 of the Proceedings of the Society for Psychical Research, vol. 6 (1890): Aksakov's account of the automatic message of 15 January 1887](assets/CA-LT-1887-stramm--psr-1890-p343-message.jpg)
@@ -70,7 +76,7 @@ A man found in a meadow with his heart stopped was resuscitated for more than an
 
 A singer-songwriter under general anaesthesia for brain surgery, her eyes taped shut and loud clicks sounding in both ears, had her body cooled and her heart stopped so that an aneurysm could be clipped. Three years later she described the bone saw and its case, a woman's voice saying her arteries were too small, and the song that was playing when she came back. The investigator checked the saw against the manufacturer's manual and found it right. But the operative record places every checked perception about two hours before the arrest, under ordinary anaesthesia, or after the anaesthetics were resumed. The case usually said to show experience during a flat EEG does not show that. Record grade **C**, verified information **V1**, independence **I0**.
 
-**Synthesis v1 (2026-12-19), after ten cards: [docs/SYNTHESIS.md](docs/SYNTHESIS.md).** In short: for crisis apparitions the verified-information layer has reached "undecided" (three records with a note made before the news, from two investigating bodies, none at the top level); everything else is not yet assessable. Progress notes: [docs/NEXT_STEPS.md](docs/NEXT_STEPS.md) (Korean).
+**Synthesis v1.1 (2026-12-19), after eleven cards: [docs/SYNTHESIS.md](docs/SYNTHESIS.md).** In short: for crisis apparitions the verified-information layer has reached "undecided" (four records with something fixed before the news, from two investigating bodies, none at the top level); everything else is not yet assessable. Progress notes: [docs/NEXT_STEPS.md](docs/NEXT_STEPS.md) (Korean).
 
 ## How to read a card
 

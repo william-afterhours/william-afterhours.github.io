@@ -7,7 +7,7 @@ role: SPR
 cluster: EU-W
 dates: "1882-"
 aliases: ["SPR", "Proceedings of the Society for Psychical Research", "Journal of the Society for Psychical Research", "Literary Committee"]
-links: [CA-FR-1880-wingfield, CA-GB-1904-mann, CA-LT-1887-stramm, P-Aksakov-A, P-Gurney-E, P-Barrett-WF, O-ASPR, DBV-GB-1924-doris]
+links: [CA-FR-1868-liebeault, P-Liebeault-AA, CA-FR-1880-wingfield, CA-GB-1904-mann, CA-LT-1887-stramm, P-Aksakov-A, P-Gurney-E, P-Barrett-WF, O-ASPR, DBV-GB-1924-doris]
 status: draft
 updated: 2026-12-19
 ---
@@ -25,6 +25,7 @@ The London society founded in 1882 whose Literary Committee (Hon. Secretaries Ed
 | 1882 | Foundation; Literary Committee's appeal for cases | EN / EU-W | | confirmed (#1 vol. I p. lxi, Myers's own account) | Exact day not checked |
 | 1883–84 | Correspondence with F. Wingfield; note-book inspected by Gurney | EN / EU-W | collector · S6 = 1 | confirmed (#1 vol. I pp. 199–201) | [[CA-FR-1880-wingfield]] |
 | 1886 | *Phantasms of the Living*, 2 vols | EN / EU-W | publisher | confirmed | archive.org `phantasmsoflivin001gurn`, `phantasmsoflivin02gurn` |
+| 1885–86 | Liébeault's letter of 4 September 1885 on the Nancy death message of 1868, printed as case 87 (vol. 1 pp. 293–294) | FR / EU-W | investigating body (the first written account exists because the SPR asked) | confirmed | [[CA-FR-1868-liebeault]] |
 | 1887 | Innes's critique and Gurney's reply in *The Nineteenth Century* | EN | rebuttal · reply | confirmed in part | See card CA-FR-1880-wingfield §9 |
 | 1889–90 | Myers prints Aksakov's Stramm–Duvanel case (*Proc.* 5 pp. 434–435) and his further documents (*Proc.* 6 pp. 343–349) | EN / EU-W | republisher (not the investigating body) | confirmed | [[CA-LT-1887-stramm]]; investigating body [[P-Aksakov-A]] |
 | 1894 | "Report on the Census of Hallucinations", *Proc. SPR* 10 | EN / EU-W | survey | confirmed (searched 2026-12-12) | Of 17 coincidences noted at the time, the note seen in 2 (p. 223). `sources/v2-search-2026-12.md` |
@@ -38,6 +39,8 @@ The London society founded in 1882 whose Literary Committee (Hon. Secretaries Ed
 |---|---|---|---|---|
 | [[CA-FR-1880-wingfield]] | R-INV | neutral | confirmed | Collector (after the record) and publisher |
 | [[CA-GB-1904-mann]] | R-INV | neutral | confirmed | Investigated in person and published (1904–05) |
+| [[CA-FR-1868-liebeault]] | R-INV | neutral | confirmed | Received and printed the witness's account (1886); counted as the investigating body |
+| [[P-Liebeault-AA]] | R-PER | neutral | confirmed | Witness of card 11; wrote to Myers in 1885 |
 | [[CA-LT-1887-stramm]] | R-INV | neutral | confirmed | Republished 1889–90 with Aksakov's further documents; not the investigating body |
 | [[P-Aksakov-A]] | R-INV | neutral | confirmed | Separate investigating body; corresponded with Myers from 1889 |
 | [[P-Gurney-E]] | R-INV | neutral | confirmed | Hon. Secretary of the Literary Committee; principal author of *Phantasms* |

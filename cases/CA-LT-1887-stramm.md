@@ -14,7 +14,7 @@ grade_R: B
 grade_V: V1
 cap: ""
 unfavorable: [H5, H7, H8]
-links: [M-ca-appearance-at-death, P-Aksakov-A, O-SPR, CA-GB-1904-mann, CA-FR-1880-wingfield]
+links: [M-ca-appearance-at-death, P-Aksakov-A, O-SPR, CA-GB-1904-mann, CA-FR-1880-wingfield, CA-FR-1868-liebeault]
 counter: none
 countable: SV
 status: reviewed
@@ -179,6 +179,7 @@ No rebuttal of this case found. `counter: none`.
 | [[M-ca-appearance-at-death]] | R-MOT | recurrence | confirmed | Third counted V entry in the CA ledger; the first from outside the SPR |
 | [[CA-GB-1904-mann]] | R-MOT | recurrence (no contact) | confirmed | Both have a dated note by a third party made before the news, holding a name and a death or night. There a dream; here automatic writing |
 | [[CA-FR-1880-wingfield]] | R-MOT | recurrence (no contact) | confirmed | An impression within hours of the death, recorded before the news |
+| [[CA-FR-1868-liebeault]] | R-MOT | recurrence (no contact) | confirmed | Another automatic message announcing a death within hours, shown to a third party before the news; Podmore 1894 cites the two together |
 | [[P-Aksakov-A]] | R-INV | neutral | confirmed | Investigator and publisher, 1887–1890 |
 | [[O-SPR]] | R-INV | neutral | confirmed | Republished from 1889 (Myers); not involved in the counted record |
 
@@ -203,7 +204,7 @@ Independence **I2**. For the S layer this adds nothing new: EU-W is already fill
 - **Automatic writing as a CA.** METHOD's CA checklist asks for distance, a real death, a time within ±12 h with a time record, and the receiver's ignorance. It names no sense. Card 9 was a dream; this is a written message, a motor automatism in the SPR's terms. It is filed under CA because the structure is met. If CA were later narrowed to sights and dreams, this card would move to a separate code and the CA V count would fall back to two.
 - **The cover phrase.** The most interesting fact in the case is also its weakest point. The message matched not the truth (suicide) but the family's euphemism, which, by the sister's account, did not yet exist on the 15th. Myers's own explanations run to influence on the father's mind by the dead. The ordinary explanation, that the wording was settled after the letter came, is not excluded and is why the details are not counted.
 - **Names.** Emma Stramm (later Madame Kaigorodoff), Kaigorodoff, David and Bertha Stramm and August Duvanel were named in print in 1889–1890, and all were adults in 1887, more than 135 years ago, so they are given as printed. Kaigorodoff's first name is not given in the sources.
-- **The second French lead.** In the same search, Dr. A. Liébeault's case of 1868 (Nancy; a medium's automatic message announcing the death of a friend at Koblenz at about 8 a.m., seen by Liébeault at 9 a.m. before the news) was read in *Phantasms* (1886, vol. 1 p. 293 f., case 87), the *Annales* (1891, vol. 1 pp. 25–26) and Liébeault's *Thérapeutique suggestive* (1891, pp. 277–279). The two accounts disagree on the friend's name ("Marguerite" in 1885, "Catherine X." in 1891). Not carded yet; see `sources/v2-search-2026-12.md` §5.
+- **The second French lead.** In the same search, Dr. A. Liébeault's case of 1868 (Nancy; a medium's automatic message announcing the death of a friend at Koblenz at about 8 a.m., seen by Liébeault at 9 a.m. before the news) was read in *Phantasms* (1886, vol. 1 p. 293 f., case 87), the *Annales* (1891, vol. 1 pp. 25–26) and Liébeault's *Thérapeutique suggestive* (1891, pp. 277–279). The two accounts disagree on the friend's name ("Marguerite" in 1885, "Catherine X." in 1891). Carded the same day as [[CA-FR-1868-liebeault]] (C/V1).
 
 ## 13. Materials
 
