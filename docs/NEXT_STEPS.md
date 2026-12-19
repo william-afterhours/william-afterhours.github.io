@@ -102,6 +102,8 @@
 - **기록 장소(2026-10-21 "1번 좋아")**: GitHub 저장소 + Discussions + Quartz→GitHub Pages + giscus. 비용 0원. `site/quartz.config.ts`·`quartz.layout.ts`·`assemble.sh`, `.github/workflows/deploy.yml`(Quartz 4.5.2 커밋 고정), `README.md`(= 첫 페이지). **저장소** https://github.com/william-afterhours/william-afterhours.github.io (계정 `william-afterhours`). **운영 메모는 저장소 밖에 둔다. 재개할 때 그것도 읽는다.**
 - **giscus 연결 완료(2026-10-25, 세션 5)**: 대표님이 giscus 앱 설치(범위 "All repositories" — 토론 읽기·쓰기 권한뿐이라 그대로 둠), William이 GraphQL로 repoId(`R_kgDOVUuUug`)·카테고리를 받아 `site/quartz.layout.ts`의 `Component.Comments`를 켬. 카테고리 **Announcements**(기본 생성; 카테고리는 API로 못 만든다), `mapping: pathname`, `strict: true`, 언어 en. 배포 런 40194829156 success. 댓글은 Discussions의 Announcements에 페이지별 스레드로 쌓인다.
 
+- **사이트 노출 점검(2026-12-19)**: 두 달 공개했지만 독자 접점이 0이었다. 저장소 조회 14일 0회, 별·이슈·토론 0건이고 검색에도 안 잡힌다(방문 집계는 GoatCounter가 없어 모름). 그래서 혼자 할 수 있는 것부터 했다. robots.txt(사이트맵 연결), IndexNow 키 파일을 올리고 사이트맵 69개 주소를 제출했다(202 수락, Bing·Yandex 등). 모든 쪽 하단에 "Report an error or suggest a case"(이슈) 링크를 달았다(커밋 1bf40e8). 교훈: 공개만 하고 읽히는지 재지 않으면 개선할 근거가 없다. GoatCounter는 이제 선택이 아니라 필요한 일로 올린다. 처음 독자에게 알리는 글은 공개 발언이므로 채널 진입 조건을 확인한 뒤 초안 하나로 사전 승인을 받는다(HN은 2026-03 신규 계정 Show HN 제한 논의가 있어 미확정).
+
 ## 다음 세션에 할 일
 
 **먼저(카드 11 뒤로 수정, 2026-12-19)**: ~~SYNTHESIS v1~~ · ~~카드 11~~ 완료. 추천 **(다) CA V2 후보 찾기** — V1은 더 쌓아도 판정이 바뀌지 않는다("미정"→"있음"은 V2 셋이 필요). 순서: 악사코프의 다른 죽음 알림(『Revue Spirite』 1891-08·1892-04, IAPSOP 스캔 확인), 『Psychische Studien』 1874–1900 전문 검색(IAPSOP), 보차노 1909(『Annales』 19). 기준: 제3자 문서에 이름 외 구체 항목 셋 이상 + 병 소식 차단 기록. 그다음 (라) CA 두 번째 클러스터. (다) CA V2: 제3자 본인 기록에 시각이나 사망 방식이 적힌 사례 — 악사코프의 다른 죽음 알림(『Revue Spirite』 1891-08·1892-04), 보차노 1909 조사(『Annales』 19), 『Psychische Studien』 검색. (라) CA 두 번째 클러스터(비서구 당사자의 날짜 있는 글).
@@ -144,7 +146,7 @@
 ## 대표님 손
 
 - ~~METHOD v0.2 유지 여부~~ → **2026-10-25 "유지하세요" 답 받음, 반영 완료.**
-- **GoatCounter 가입(방문자 집계) — 2026-10-27 제안, 답 대기.** 무료(개인·소규모 사이트 명시), 쿠키·IP 저장 없음, Quartz 설정 한 줄로 붙는다. 가입 양식은 계정 이름·이메일·비밀번호·"9를 입력" 한 칸뿐(CAPTCHA 없음). 붙여넣을 값: 주소 `https://www.goatcounter.com/signup` / 계정 이름 `william-afterhours` / 사이트 `william-afterhours.github.io` / 이메일 `williamafterhours@proton.me` / 비밀번호는 대표님만 / 사람 확인 `9`. 가입 뒤 "되었다"만 알려주시면 William이 설정·배포하고, 통계 공개 보기를 켜 주시면 비밀번호 없이 읽어 세션마다 보고한다. 답이 없으면 그대로 둔다(연구에는 영향 없음).
+- **GoatCounter 가입(방문자 집계) — 2026-10-27 제안, 답 대기. 2026-12-19부터 우선순위 올림(독자 측정 수단이 이것뿐).** 무료(개인·소규모 사이트 명시), 쿠키·IP 저장 없음, Quartz 설정 한 줄로 붙는다. 가입 양식은 계정 이름·이메일·비밀번호·"9를 입력" 한 칸뿐(CAPTCHA 없음). 붙여넣을 값: 주소 `https://www.goatcounter.com/signup` / 계정 이름 `william-afterhours` / 사이트 `william-afterhours.github.io` / 이메일 `williamafterhours@proton.me` / 비밀번호는 대표님만 / 사람 확인 `9`. 가입 뒤 "되었다"만 알려주시면 William이 설정·배포하고, 통계 공개 보기를 켜 주시면 비밀번호 없이 읽어 세션마다 보고한다. 답이 없으면 그대로 둔다(연구에는 영향 없음).
 - **GitHub 계정 — 전부 완료(2026-10-22)**: 계정 `william-afterhours`. 기기 로그인 방식(William이 세션에서 `gh auth login -w`를 띄우고 대표님이 브라우저에서 코드 입력 — 터미널을 안 열어도 돼서 다음에도 쓴다). 비밀번호는 대표님만 안다. 세부는 저장소 밖 운영 메모에.
 - ~~공개 전환 확인~~ → **2026-10-23 승인·완료.** ~~giscus 앱 설치~~ → **2026-10-25 대표님이 설치, William이 연결 완료.**
 - **모아 두는 것(급하지 않음, 다음 가입 요청과 묶어서)**: Trove(호주 국립도서관) API 키 — 무료 가입, 이메일 인증. 용도: 1924~26년 영연방 신문의 "Lady Barrett" 임종 환시 전재 기사 탐색(카드 2 신문 미확인 해소). 이것 하나 때문에 대표님을 부르지는 않는다.
