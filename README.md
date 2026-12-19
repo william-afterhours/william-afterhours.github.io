@@ -70,7 +70,7 @@ A man found in a meadow with his heart stopped was resuscitated for more than an
 
 A singer-songwriter under general anaesthesia for brain surgery, her eyes taped shut and loud clicks sounding in both ears, had her body cooled and her heart stopped so that an aneurysm could be clipped. Three years later she described the bone saw and its case, a woman's voice saying her arteries were too small, and the song that was playing when she came back. The investigator checked the saw against the manufacturer's manual and found it right. But the operative record places every checked perception about two hours before the arrest, under ordinary anaesthesia, or after the anaesthetics were resumed. The case usually said to show experience during a flat EEG does not show that. Record grade **C**, verified information **V1**, independence **I0**.
 
-A synthesis ([docs/SYNTHESIS.md](docs/SYNTHESIS.md)) will be written when ten cards are done. Progress notes: [docs/NEXT_STEPS.md](docs/NEXT_STEPS.md) (Korean).
+**Synthesis v1 (2026-12-19), after ten cards: [docs/SYNTHESIS.md](docs/SYNTHESIS.md).** In short: for crisis apparitions the verified-information layer has reached "undecided" (three records with a note made before the news, from two investigating bodies, none at the top level); everything else is not yet assessable. Progress notes: [docs/NEXT_STEPS.md](docs/NEXT_STEPS.md) (Korean).
 
 ## How to read a card
 

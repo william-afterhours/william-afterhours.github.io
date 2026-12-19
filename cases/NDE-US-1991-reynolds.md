@@ -16,9 +16,9 @@ cap: ""
 unfavorable: []
 links: [P-Reynolds-Pam, P-Sabom-MB, P-Spetzler-RF, L-Barrow-Neurological-Institute, P-Woerlee-GM, P-Augustine-K, O-Merkawah, M-obe-veridical-resuscitation, NDE-NL-1979-dentures]
 counter: C
-countable: SV
+countable: V
 status: reviewed
-updated: 2026-10-25
+updated: 2026-12-19
 ---
 
 # Pam Reynolds and the bone saw — a woman under general anaesthesia for brain surgery with induced cardiac standstill describes the saw, a conversation about her arteries and the music in the room (Phoenix, 1991)
@@ -213,6 +213,7 @@ Cluster: EU-W / record year 1994 vs baseline year for NDE 1975 → after / inves
 
 ## 12. Notes
 
+- **Correction (2026-12-19, while writing SYNTHESIS v1).** The `countable` field read `SV`. Under METHOD §9 the S layer needs R ≥ B and I2; this card is C and I0, so it counts for the V layer only. Changed to `V`. No grade changed; the card was never used to fill an S-layer cluster.
 - Names. "Pam Reynolds" was a pseudonym chosen by Sabom [#3]; her real name became public with the 2002 film and later reporting, and she died in 2010 [#13]. The card keeps the name used in the literature. The cardiac surgeon (Dr M.), the physician she spoke to afterwards (Dr B.) and the institute's monitoring practitioner (S.C.) are living or of unknown status and are given initials, although the texts name them; Sabom, Spetzler and the authors of the debate are public authors and are named.
 - The central result is timing. All four verified items fall in phases of normal temperature with anaesthesia running; Reynolds gave no time for the tunnel and the relatives; the record as quoted does not time the end of the period of absent brain activity. Sabom's own words: the case "gives us tantalizing clues but no definite answers" [#1 pp. 189–190 via #2], and "modern descriptions of NDEs are not accounts of life after death" [#1 p. 198 via #2]. "Since she did live then by definition she was never dead… Doctors can save people from death and rescue some who are close to death, but they cannot raise people from the dead" [#1 pp. 49–50 via #2].
 - The clicks. Reynolds never mentioned them [#5, #10]. Woerlee reads this as consistent with hearing speech without consciously registering the clicks; Smit reads it as proof that she could not have heard through her ears, because a musician would have been tormented by them. The fact is the same; it decides nothing.

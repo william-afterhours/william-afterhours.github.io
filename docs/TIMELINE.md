@@ -22,7 +22,7 @@ Columns: event year → year of the first record · card · phenomenon code and 
 | 1904 → 1904 | [[CA-GB-1904-mann\|\"X. Dream\": Dr. Mann's diary (Cambridge, 1904)]] | CA ·  | EU-W · GB | [[O-SPR]] | A · V1 · I1 · V | reviewed |
 | 1924 → 1926 | [[DBV-GB-1924-doris\|Doris sees Vida (London, 1924)]] | DBV · V | EU-W · GB | [[P-Barrett-WF]] | B · V1 · I0 · V | reviewed |
 | 1979 → 1991 | [[NDE-NL-1979-dentures\|The man with the dentures (Nijmegen, 1979)]] | NDE · V | EU-W · NL | [[O-Merkawah]] | C · V1 · I0 · V | reviewed |
-| 1991 → 1994 | [[NDE-US-1991-reynolds\|Pam Reynolds and the bone saw (Phoenix, 1991)]] | NDE · V | EU-W · US | [[P-Sabom-MB]] | C · V1 · I0 · SV | reviewed |
+| 1991 → 1994 | [[NDE-US-1991-reynolds\|Pam Reynolds and the bone saw (Phoenix, 1991)]] | NDE · V | EU-W · US | [[P-Sabom-MB]] | C · V1 · I0 · V | reviewed |
 
 ## Entities
 
@@ -55,7 +55,7 @@ Columns: event year → year of the first record · card · phenomenon code and 
 
 ## Link check
 
-- 430 wikilinks in 64 files checked on 2026-12-19.
+- 452 wikilinks in 66 files checked on 2026-12-19.
 - 4 link(s) point to pages that do not exist yet (planned cards count as leads, not records):
   - `cases/NDE-NL-1979-dentures.md` → `NDE-INTL-2014-aware`
   - `entities/M-obe-veridical-resuscitation.md` → `NDE-INTL-2014-aware`
