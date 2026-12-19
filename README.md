@@ -10,6 +10,12 @@ Full charter: [docs/CHARTER.md](docs/CHARTER.md). Grading scale and rules: [docs
 
 ## Cases so far
 
+### ["About three o'clock to-day": Emma Stramm's automatic message (Wilna, 1887)](cases/CA-LT-1887-stramm.md)
+
+![Page 343 of the Proceedings of the Society for Psychical Research, vol. 6 (1890): Aksakov's account of the automatic message of 15 January 1887](assets/CA-LT-1887-stramm--psr-1890-p343-message.jpg)
+
+On the evening of 15 January 1887 a Swiss governess in Wilna (now Vilnius) wrote, by automatic writing, that a man she had refused to marry six years before had died "about three o'clock to-day". Four days later the Russian investigator Alexander Aksakov noted the message in his memorandum book. On the 23rd her father's letter arrived: the man had died on the 15th at about three in the afternoon. The message gave the cause as a blood clot, the family's cover phrase; he had in fact shot himself. It is the first counted crisis apparition investigated outside the Society for Psychical Research. Record grade **B**, verified information **V1**, independence **I2**. It falls short of V2 because the investigator's note holds only the name and the death, the hour and cause stand on the medium's own sheet, and everyone involved was a spiritualist.
+
 ### ["X. Dream": Dr. Mann's diary (Cambridge, 1904)](cases/CA-GB-1904-mann.md)
 
 ![Page 100 of the Journal of the Society for Psychical Research, June 1905: Mrs. Mann's account of her dream, signed S. Mann and A. H. Mann](assets/CA-GB-1904-mann--jspr-1905-p100-account.jpg)

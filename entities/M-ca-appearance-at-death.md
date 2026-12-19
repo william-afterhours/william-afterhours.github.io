@@ -7,9 +7,9 @@ role: ""
 cluster: ""
 dates: "643-"
 aliases: ["crisis apparition", "wraith", "phantasm of the dying", "來別 (comes to take leave)"]
-links: [CA-FR-1880-wingfield, CA-GB-1904-mann, CA-CN-643-shensu, O-SPR]
+links: [CA-FR-1880-wingfield, CA-GB-1904-mann, CA-LT-1887-stramm, CA-CN-643-shensu, O-SPR, P-Aksakov-A]
 status: draft
-updated: 2026-12-12
+updated: 2026-12-19
 ---
 
 # Motif: the appearance at death (CA, S layer ledger)
@@ -27,9 +27,11 @@ The S-layer ledger for crisis apparitions (METHOD §1, code CA): a person appear
 | 1874 | *Phantasms* case 197 — Isabella Bird sees "Mountain Jim" at Interlaken; a note made with a companion, diaries not shown | EN / EU-W | lead | confirmed (as printed) | Timing 8 h after or 16 h before the death, depending on the day. Not carded |
 | 1880 | [[CA-FR-1880-wingfield]] — Frederick Wingfield's dream of his brother, dated note before the news | EN / EU-W | **I2 · B/V1 · counted (SV)** | confirmed | First counted CA card. Fills EU-W for the CA S layer |
 | 1873 | Lady Dufferin's journal (*JSPR* 6, G. 236): an Ottawa servant girl's letter to her drowned lover tells a dream of his drowning "on the day of my arrival" | EN / EU-W | lead | confirmed (as printed) | The percipient's own letter, issued before the news; timing loose; nobody named. Not carded. `sources/v2-search-2026-12.md` |
+| 1868 | Dr. A. Liébeault (Nancy): a medium's automatic message announcing the death of a friend at Koblenz at about 8 a.m., brought to Liébeault at 9 a.m., before the news (*Phantasms* vol. 1 p. 293 f.; *Annales des sciences psychiques* 1 pp. 25–26; Liébeault 1891 pp. 277–279) | FR / EU-W | lead | confirmed | Liébeault saw the sheet before the news (S5 = 1). His two accounts disagree on the friend's name. Not carded yet. `sources/v2-search-2026-12.md` §5 |
+| 1887 | [[CA-LT-1887-stramm]] — Emma Stramm's automatic message at Wilna: August Duvanel dead "about three o'clock to-day"; investigator Aksakov notes it on the 19th, the news arrives on the 23rd | FR / EU-W | **I2 · B/V1 · counted (SV)** | confirmed | First counted CA from outside the SPR. Investigator's dated note (S5 = 2), holding name and death. The stated cause matched the family's cover phrase, not the suicide |
 | 1904 | [[CA-GB-1904-mann]] — Mrs. Mann dreams of her old doctor the night he dies; her husband notes "X. Dream" in his diary that morning | EN / EU-W | **I1 · A/V1 · counted (V)** | confirmed | First third-party prior record in the study (S5 = 2). V2 fails on C and L |
 
-**Count (2026-12-12).** CA S layer: 1 cluster filled (EU-W, B; card 9 is I1 and adds nothing to S). CA V layer: V1 × 2 (cards 8, 9), V2 × 0. Investigating bodies among counted cards: 1 (SPR).
+**Count (2026-12-19).** CA S layer: 1 cluster filled (EU-W, B; cards 9 and 10 add nothing new to S). CA V layer: V1 × 3 (cards 8, 9, 10), V2 × 0. Investigating bodies among counted cards: 2 (SPR; Aksakov). METHOD §8 V verdict: **undecided** (three or more V1, no V2).
 
 ## 3. Connections
 
@@ -38,7 +40,9 @@ The S-layer ledger for crisis apparitions (METHOD §1, code CA): a person appear
 | [[CA-FR-1880-wingfield]] | R-MOT | recurrence | confirmed | Counted entry |
 | [[CA-GB-1904-mann]] | R-MOT | recurrence | confirmed | Counted entry (V layer) |
 | [[CA-CN-643-shensu]] | R-MOT | recurrence (no contact) | confirmed | Same structure, different cluster, not counted |
+| [[CA-LT-1887-stramm]] | R-MOT | recurrence | confirmed | Counted entry (S and V); automatic writing |
 | [[O-SPR]] | R-INV | neutral | confirmed | Main collector of Western cases |
+| [[P-Aksakov-A]] | R-INV | neutral | confirmed | Second investigating body (card 10) |
 
 ## 4. Sources
 

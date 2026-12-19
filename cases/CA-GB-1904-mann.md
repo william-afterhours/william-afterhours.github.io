@@ -14,11 +14,11 @@ grade_R: A
 grade_V: V1
 cap: ""
 unfavorable: [H5, H6, H7, H8]
-links: [M-ca-appearance-at-death, O-SPR, CA-FR-1880-wingfield]
+links: [M-ca-appearance-at-death, O-SPR, CA-FR-1880-wingfield, CA-LT-1887-stramm]
 counter: none
 countable: V
 status: reviewed
-updated: 2026-12-12
+updated: 2026-12-19
 ---
 
 # "X. Dream" — a Cambridge woman dreams of an old friend she has not seen for ten years; her husband writes the name and "Dream" in his diary that morning; a week later a notice comes that the friend died at 4.30 that same morning (England, 1904)
@@ -167,6 +167,7 @@ No rebuttal of this case found. `counter: none`.
 |---|---|---|---|---|
 | [[M-ca-appearance-at-death]] | R-MOT | recurrence | confirmed | Second counted entry in the CA motif ledger (EU-W); first with a third-party prior record |
 | [[CA-FR-1880-wingfield]] | R-MOT | recurrence (no contact) | confirmed | The same pattern 24 years apart: a dream visit within hours of the death, noted next morning before the news. There, the dreamer's own note; here, the husband's |
+| [[CA-LT-1887-stramm]] | R-MOT | recurrence (no contact) | confirmed | The other dated third-party note made before the news (an investigator's memo, 1887); from a second investigating body |
 | [[O-SPR]] | R-INV | neutral | confirmed | Investigated (Sidgwick, Stratton) and published, 1904–05; reprinted 1923 |
 
 ## 11. Cultural independence
@@ -185,7 +186,7 @@ Independence **I1** (④ unknown). This does not matter here: the CA S layer's E
 
 ## 12. Notes
 
-- **What this card means for the count.** CA S layer: unchanged (EU-W filled by card 8; this card is I1, so not counted for S). CA V layer: V1 × 2 (cards 8 and 9), both from one investigating body (SPR). V2 remains 0 across the study.
+- **What this card means for the count.** CA S layer: unchanged (EU-W filled by card 8; this card is I1, so not counted for S). CA V layer at the time: V1 × 2 (cards 8 and 9), both from one investigating body (SPR). V2 remains 0 across the study. (2026-12-19: card 10 adds a third V1 from a second body; see [[CA-LT-1887-stramm]] §12.)
 - **The husband as a third party (judgment recorded).** METHOD's S5 = 2 asks for "a dated document by a third party (investigator, medical staff, recorder)". The examples are disinterested people. The husband is a different person from the experiencer, who wrote the note in his own diary, so the wording is met. His closeness to her is weighed under F, not S5. If a stricter reading excluded family members, S5 would be 1 and the grade would still be V1, because L and C already stop V2.
 - **Why not V2: what is missing.** A third-party note now exists. What the case lacks is content and closure. (1) The prior note should hold three or more specific items that match (item C). Here it holds a name and a night. (2) The routes by which the dreamer could have known of the dying should be investigated and blocked (item L). Here the seizure was not asked about. For a crisis apparition, the most a dream note usually carries is a person and a time. A V2 crisis apparition therefore probably needs a prior record that also names the manner (drowning, a fall, a wound) or a scene detail, or a sender whose illness was not known to anyone in the house.
 - **Grade A is about the record, not the claim.** The record is excellent: same-day third-party note, in-person interview within a month, outside confirmation of the time of death. The claim it supports is narrow: a dream of one man on the night he died.
